@@ -1,1 +1,1 @@
-Welcome to the em400 wiki!
+* [[Interfejs debuggera]] - jak miałby wyglądać interfejs dla zewnętrznych debuggerów
