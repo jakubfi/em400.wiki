@@ -1,1 +1,1 @@
-* [[Interfejs debuggera]] - jak miałby wyglądać interfejs dla zewnętrznych debuggerów
+ 
